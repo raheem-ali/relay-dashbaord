@@ -1,0 +1,26 @@
+@"
+# Dependencies & build artifacts
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+backend/vendor/
+backend/node_modules/
+backend/public/build/
+backend/public/hot
+
+# Environment & local files
+.env
+.env.*
+!.env.example
+frontend/.env*
+backend/.env*
+backend/storage/*.key
+backend/storage/logs/*.log
+backend/bootstrap/cache/*.php
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+"@ | Out-File -FilePath .gitignore -Encoding utf8
